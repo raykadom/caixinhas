@@ -1,0 +1,60 @@
+
+.box {
+    background-color:aquamarine ;
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+}
+
+.linha1 {
+    display: flex;
+    justify-content:flex-start ;
+    
+}
+.linha2 {
+    display: flex;
+    justify-content:center ;
+    
+}
+.linha3{
+    display: flex;
+    justify-content:flex-end ;
+    
+}
+.linha4 {
+    display: flex;
+    justify-content:space-between;
+    
+}
+.linha5 {
+    display: flex;
+    justify-content:space-around ;
+    
+}
+.linha6 {
+    display: flex;
+    justify-content:space-evenly ;
+    
+}
+.linha7 {
+    display: flex;
+    justify-content:center ;
+    
+}
+.linha8 {
+    display: flex;
+    justify-content:space-between ;
+    
+}
+.linha9 {
+    display: flex;
+    justify-content:space-around ;
+
+    
+}
+.linha10 {
+    display: flex;
+    justify-content:center ;
+    
+}
+
